@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="lo">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 - Waste to Wealth</title>
+  <style>
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: #f3f7f4; color: #16352a; }
+    .card { max-width: 560px; margin: 24px; padding: 28px; background: #fff; border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,.08); text-align: center; }
+    h1 { margin: 0 0 10px; font-size: 28px; }
+    p { margin: 8px 0; line-height: 1.7; color: #4a5f57; }
+    a.btn { display: inline-block; margin-top: 16px; padding: 12px 18px; border-radius: 10px; background: #1f8f5f; color: #fff; text-decoration: none; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>404</h1>
+    <p>ບໍ່ພົບໜ້ານີ້ / Page not found</p>
+    <a class="btn" id="home" href="/">ໄປໜ້າຫຼັກ / Home</a>
+  </div>
+<script>
+    // GitHub Pages: a project site lives under /repo-name/
+    if (location.hostname.endsWith('.github.io')) {
+      var first = location.pathname.split('/')[1];
+      if (first && first.indexOf('.') < 0) document.getElementById('home').href = '/' + first + '/';
+    }
+  </script>
+</body>
+</html>
